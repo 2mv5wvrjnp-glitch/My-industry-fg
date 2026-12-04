@@ -1,0 +1,6 @@
+{
+  "name": "Industria 3D — Simulatore Manifatturiero",
+  "description": "Gioco gestionale ed economico in 3D isometrico: guida una società manifatturiera da un piccolo capannone fino a un grande polo industriale.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

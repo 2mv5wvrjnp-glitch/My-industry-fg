@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+    touch-action: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: "Outfit", "Plus Jakarta Sans", sans-serif;
+  }
+
+  .font-mono-num {
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Stile UI "Chunky" Cartoon-Clean tattile (stile Clash of Clans / Two Point) */
+.btn-chunky {
+  border-bottom-width: 4px;
+  border-bottom-color: rgba(15, 23, 42, 0.34);
+  box-shadow: 0 3px 0 rgba(15, 23, 42, 0.22);
+  transition: transform 90ms ease, filter 120ms ease, box-shadow 90ms ease;
+}
+
+.btn-chunky:hover:not(:disabled) {
+  filter: brightness(1.06);
+}
+
+.btn-chunky:active:not(:disabled) {
+  transform: translateY(2px);
+  border-bottom-width: 2px;
+  box-shadow: 0 1px 0 rgba(15, 23, 42, 0.22);
+}
+
+.card-chunky {
+  border: 2px solid #cbd5e1;
+  border-bottom-width: 5px;
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.16);
+}
+
+.progress-chunky {
+  border: 2px solid rgba(15, 23, 42, 0.18);
+  box-shadow: inset 0 2px 3px rgba(15, 23, 42, 0.18);
+}
+
+/* Custom clean scrollbar for management drawers and modals */
+.custom-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.custom-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.custom-scroll::-webkit-scrollbar-thumb {
+  background: rgba(100, 116, 139, 0.3);
+  border-radius: 9999px;
+}
+
+.custom-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(100, 116, 139, 0.5);
+}
